@@ -1,0 +1,29 @@
+
+<routes>
+
+<vType id="car" vClass="passenger" accel="2.6" decel="4.5" maxSpeed="13.9" length="5" guiShape="passenger"/>
+
+<vType id="ambulance" vClass="emergency" accel="3.0" decel="5.0" maxSpeed="20" length="6" guiShape="emergency"/>
+
+<vType id="fire" vClass="emergency" accel="2.5" decel="5.0" maxSpeed="18" length="8" guiShape="truck"/>
+
+<vType id="police" vClass="emergency" accel="3.0" decel="5.0" maxSpeed="20" length="5" guiShape="passenger"/>
+
+
+    <route id="west_east" edges="A1B1 B1C1"/>
+    <route id="east_west" edges="C1B1 B1A1"/>
+    <route id="south_north" edges="B0B1 B1B2"/>
+    <route id="north_south" edges="B2B1 B1B0"/>
+
+    <vehicle id="car1" type="car" route="west_east" depart="0"/>
+    <vehicle id="car2" type="car" route="east_west" depart="2"/>
+    <vehicle id="car3" type="car" route="south_north" depart="4"/>
+    <vehicle id="car4" type="car" route="north_south" depart="6"/>
+
+    <vehicle id="ambulance1" type="ambulance" route="west_east" depart="10"/>
+    <vehicle id="fire1" type="fire" route="south_north" depart="12"/>
+    <vehicle id="police1" type="police" route="east_west" depart="14"/>
+
+    <vehicle id="ambulance2" type="ambulance" route="north_south" depart="16"/>
+    <vehicle id="ambulance3" type="ambulance" route="east_west" depart="18"/>
+</routes>

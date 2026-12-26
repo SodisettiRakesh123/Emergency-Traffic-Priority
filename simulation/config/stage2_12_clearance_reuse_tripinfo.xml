@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-12-24T09:08:19.527361+05:30 by Eclipse SUMO sumo 1.29.0
+<sumoConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/sumoConfiguration.xsd">
+
+    <input>
+        <net-file value="simulation/config/../network/fourway_emergency_test.net.xml"/>
+        <route-files value="simulation/config/../routes/green_corridor_stage2_4_variable_speed_test.rou.xml"/>
+    </input>
+
+    <output>
+        <tripinfo-output value="simulation/config/stage2_12_clearance_reuse_tripinfo.xml"/>
+    </output>
+
+    <time>
+        <begin value="0"/>
+        <end value="300"/>
+    </time>
+
+    <report>
+        <no-step-log value="true"/>
+    </report>
+
+    <traci_server>
+        <remote-port value="56457"/>
+    </traci_server>
+
+    <random_number>
+        <seed value="42"/>
+    </random_number>
+
+</sumoConfiguration>
+-->
+
+<tripinfos xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/tripinfo_file.xsd">
+    <tripinfo id="car3" depart="4.00" departLane="B0B1_0" departPos="5.10" departSpeed="13.89" departDelay="0.00" arrival="48.00" arrivalLane="B1B2_0" arrivalPos="279.20" arrivalSpeed="13.24" duration="44.00" routeLength="574.10" waitingTime="0.00" waitingCount="0" stopTime="0.00" timeLoss="1.98" rerouteNo="0" devices="tripinfo_car3" vType="car" speedFactor="1.16" vaporized=""/>
+    <tripinfo id="car4" depart="6.00" departLane="B2B1_0" departPos="5.10" departSpeed="12.24" departDelay="0.00" arrival="56.00" arrivalLane="B1B0_0" arrivalPos="279.20" arrivalSpeed="11.55" duration="50.00" routeLength="574.10" waitingTime="0.00" waitingCount="0" stopTime="0.00" timeLoss="2.54" rerouteNo="0" devices="tripinfo_car4" vType="car" speedFactor="0.88" vaporized=""/>
+    <tripinfo id="car2" depart="2.00" departLane="C1B1_0" departPos="5.10" departSpeed="13.89" departDelay="0.00" arrival="81.00" arrivalLane="B1A1_0" arrivalPos="279.20" arrivalSpeed="13.87" duration="79.00" routeLength="574.10" waitingTime="30.00" waitingCount="1" stopTime="0.00" timeLoss="37.33" rerouteNo="0" devices="tripinfo_car2" vType="car" speedFactor="1.07" vaporized=""/>
+    <tripinfo id="car1" depart="0.00" departLane="A1B1_1" departPos="5.10" departSpeed="13.17" departDelay="0.00" arrival="93.00" arrivalLane="B1C1_0" arrivalPos="279.20" arrivalSpeed="12.99" duration="93.00" routeLength="574.10" waitingTime="42.00" waitingCount="1" stopTime="0.00" timeLoss="49.08" rerouteNo="0" devices="tripinfo_car1" vType="car" speedFactor="0.95" vaporized=""/>
+    <tripinfo id="corridor_ambulance_1" depart="0.00" departLane="A0A1_0" departPos="6.10" departSpeed="13.89" departDelay="0.00" arrival="95.00" arrivalLane="B2C2_0" arrivalPos="283.20" arrivalSpeed="13.84" duration="95.00" routeLength="1156.11" waitingTime="0.00" waitingCount="0" stopTime="0.00" timeLoss="9.45" rerouteNo="0" devices="tripinfo_corridor_ambulance_1" vType="ambulance" speedFactor="1.00" vaporized=""/>
+    <tripinfo id="corridor_ambulance_2" depart="0.00" departLane="C0C1_1" departPos="6.10" departSpeed="13.89" departDelay="0.00" arrival="105.00" arrivalLane="A1A2_0" arrivalPos="283.20" arrivalSpeed="13.22" duration="105.00" routeLength="1173.04" waitingTime="7.00" waitingCount="1" stopTime="0.00" timeLoss="18.87" rerouteNo="0" devices="tripinfo_corridor_ambulance_2" vType="ambulance" speedFactor="1.00" vaporized=""/>
+    <tripinfo id="corridor_police_1" depart="0.00" departLane="C2C1_0" departPos="5.10" departSpeed="13.89" departDelay="0.00" arrival="160.00" arrivalLane="B2A2_1" arrivalPos="283.20" arrivalSpeed="13.64" duration="160.00" routeLength="1157.11" waitingTime="56.00" waitingCount="3" stopTime="0.00" timeLoss="74.30" rerouteNo="0" devices="tripinfo_corridor_police_1" vType="police" speedFactor="1.00" vaporized=""/>
+    <tripinfo id="corridor_fire_1" depart="0.00" departLane="A2A1_1" departPos="8.10" departSpeed="8.00" departDelay="0.00" arrival="177.00" arrivalLane="B0C0_0" arrivalPos="283.20" arrivalSpeed="7.79" duration="177.00" routeLength="1164.43" waitingTime="13.00" waitingCount="1" stopTime="0.00" timeLoss="30.95" rerouteNo="0" devices="tripinfo_corridor_fire_1" vType="fire" speedFactor="1.00" vaporized=""/>
+</tripinfos>

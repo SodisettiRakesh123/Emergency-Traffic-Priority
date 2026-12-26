@@ -1,0 +1,65 @@
+
+<routes>
+
+    <!-- Emergency vehicle types -->
+    <vType id="ambulance"
+           vClass="emergency"
+           accel="3.0"
+           decel="5.0"
+           maxSpeed="20"
+           length="6"
+           guiShape="emergency"/>
+
+    <vType id="fire"
+           vClass="emergency"
+           accel="2.5"
+           decel="5.0"
+           maxSpeed="18"
+           length="8"
+           guiShape="truck"/>
+
+    <vType id="police"
+           vClass="emergency"
+           accel="3.0"
+           decel="5.0"
+           maxSpeed="20"
+           length="5"
+           guiShape="passenger"/>
+
+    <!-- Multi-intersection corridors -->
+
+    <route id="corridor_1"
+           edges="A0A1 A1B1 B1B2 B2C2"/>
+
+    <route id="corridor_2"
+           edges="C0C1 C1B1 B1A1 A1A2"/>
+
+    <route id="corridor_3"
+           edges="A2A1 A1B1 B1B0 B0C0"/>
+
+    <route id="corridor_4"
+           edges="C2C1 C1B1 B1B2 B2A2"/>
+
+    <!-- Emergency vehicles -->
+
+    <vehicle id="corridor_ambulance_1"
+             type="ambulance"
+             route="corridor_1"
+             depart="0"/>
+
+    <vehicle id="corridor_ambulance_2"
+             type="ambulance"
+             route="corridor_2"
+             depart="20"/>
+
+    <vehicle id="corridor_fire_1"
+             type="fire"
+             route="corridor_3"
+             depart="40"/>
+
+    <vehicle id="corridor_police_1"
+             type="police"
+             route="corridor_4"
+             depart="60"/>
+
+</routes>

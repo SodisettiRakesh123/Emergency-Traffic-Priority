@@ -1,0 +1,15 @@
+<configuration>
+    <input>
+        <net-file value="../network/fourway_emergency_test.net.xml"/>
+        <route-files value="../routes/green_corridor_simultaneous_traffic_test.rou.xml"/>
+    </input>
+
+    <time>
+        <begin value="0"/>
+        <end value="300"/>
+    </time>
+
+    <output>
+        <tripinfo-output value="mixed_traffic_tripinfo.xml"/>
+    </output>
+</configuration>

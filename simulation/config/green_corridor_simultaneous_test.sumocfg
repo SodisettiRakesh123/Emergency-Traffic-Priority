@@ -1,0 +1,12 @@
+
+<configuration>
+    <input>
+        <net-file value="../network/fourway_emergency_test.net.xml"/>
+        <route-files value="../routes/green_corridor_simultaneous_test.rou.xml"/>
+    </input>
+
+    <time>
+        <begin value="0"/>
+        <end value="300"/>
+    </time>
+</configuration>

@@ -1,0 +1,19 @@
+<configuration>
+    <input>
+        <net-file value="../network/fourway_emergency_test.net.xml"/>
+        <route-files value="../routes/green_corridor_stage2_4_variable_speed_test.rou.xml"/>
+    </input>
+
+    <time>
+        <begin value="0"/>
+        <end value="300"/>
+    </time>
+
+    <output>
+        <tripinfo-output value="stage2_5_normal_traffic_tripinfo.xml"/>
+    </output>
+
+    <report>
+        <no-step-log value="true"/>
+    </report>
+</configuration>

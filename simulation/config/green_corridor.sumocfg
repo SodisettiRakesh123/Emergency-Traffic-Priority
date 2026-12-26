@@ -1,0 +1,14 @@
+
+<configuration>
+
+    <input>
+        <net-file value="../network/fourway.net.xml"/>
+        <route-files value="../routes/green_corridor.rou.xml"/>
+    </input>
+
+    <time>
+        <begin value="0"/>
+        <end value="240"/>
+    </time>
+
+</configuration>
