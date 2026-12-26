@@ -1,0 +1,13 @@
+<configuration>
+  <input>
+    <net-file value="../network/fourway_stage2_14_optimized.net.xml" />
+    <route-files value="../routes/green_corridor_stage2_21_multi_seed_test.rou.xml" />
+  </input>
+  <time>
+    <begin value="0" />
+    <end value="300" />
+  </time>
+  <output>
+    <tripinfo-output value="stage2_21_seed_42_tripinfo.xml" />
+  </output>
+</configuration>

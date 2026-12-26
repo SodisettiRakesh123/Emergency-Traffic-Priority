@@ -1,0 +1,16 @@
+
+<configuration>
+    <input>
+        <net-file value="../network/fourway_stage2_14_optimized.net.xml"/>
+        <route-files value="../routes/green_corridor_stage2_16_advanced_optimization_test.rou.xml"/>
+    </input>
+
+    <time>
+        <begin value="0"/>
+        <end value="300"/>
+    </time>
+
+    <output>
+        <tripinfo-output value="stage2_16_advanced_optimization_tripinfo.xml"/>
+    </output>
+</configuration>

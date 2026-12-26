@@ -1,0 +1,15 @@
+<configuration>
+    <input>
+        <net-file value="../network/fourway_stage2_14_optimized.net.xml"/>
+        <route-files value="../routes/green_corridor_stage2_20_balanced_queue_aware_test.rou.xml"/>
+    </input>
+
+    <time>
+        <begin value="0"/>
+        <end value="300"/>
+    </time>
+
+    <output>
+        <tripinfo-output value="stage2_20_balanced_queue_aware_tripinfo.xml"/>
+    </output>
+</configuration>
