@@ -1,0 +1,13 @@
+<configuration>
+  <input>
+    <net-file value="../stage2_21_multi_seed_robustness/simulation/network/fourway_stage2_14_optimized.net.xml" />
+    <route-files value="D2_40_normal_vehicles.rou.xml" />
+  </input>
+  <time>
+    <begin value="0" />
+    <end value="600" />
+  </time>
+  <output>
+    <tripinfo-output value="D2_seed_42_tripinfo.xml" />
+  </output>
+</configuration>

@@ -1,0 +1,18 @@
+.venv/
+__pycache__/
+*.pyc
+*.log
+.idea/
+.vscode/
+*.zip
+ai_models/
+pretrained_models/
+data/raw/
+results/
+test audio/
+0
+0.35
+0.5
+1
+85
+self.*
